@@ -10,7 +10,9 @@ The goal of this task is research the current available softwares and define a s
 
 ### Leverage Github Project as the core of the process.
 
-* Create a todo for each actionable item. All the completed tasks should be moved to "Done" first, then archive, in this way, they are [searchable from the filter](https://github.blog/2018-06-28-archive-project-board-cards/).
+* Create a todo for each actionable item.
+    * Each of the item shouldn't take more than 4 [Pomodoro](https://en.wikipedia.org/wiki/Pomodoro_Technique). It it is take longer, dived into sub tasks. 
+    * All the completed tasks should be moved to "Done" first, then archive, in this way, they are [searchable from the filter](https://github.blog/2018-06-28-archive-project-board-cards/).
 * When task is done, at the end of the card, append proper result link, start with the keyword: `Fix: `
     * Code changes, associate a commit hash or pull request link
     * Documents, associate with a link
