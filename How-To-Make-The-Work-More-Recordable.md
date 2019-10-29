@@ -14,7 +14,7 @@ The goal of this task is research the current available softwares and define a s
 * When task is done, at the end of the card, append proper result link, start with the keyword: `Fix: `
     * Code changes, associate a commit hash or pull request link
     * Documents, associate with a link
-* For code changes, include the todo link at the end of the commit message, start with the keyword: `Refer: `
+* For code changes, include the todo link at the end of the commit message, start with the keyword: `Card: `
 * Avoid duplicate information, store everything on Github under the repository. E.g. Currently the todos and this article are in both Github and Evernote, they should be moved to Github Project and Github Wiki separately.
 
 ### Clear Commit
