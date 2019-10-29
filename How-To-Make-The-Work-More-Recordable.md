@@ -21,4 +21,6 @@ The goal of this task is research the current available softwares and define a s
 
 Each of the commit needs to have a clear commit message, and each commit should accomplish just ONE task instead of MANY. There are more details on [how to write a better commit message](https://github.com/tningjs/a-mindspace/blob/master/CONTRIBUTING.md#git-commit-messages).
 
-### Use bitly.com to shorten the URLs whenever necessary, if an article is has a short Url, put it in from of the content.
+### Shorten Urls
+
+Use bitly.com to shorten the Urls whenever necessary, if an article is has a short Url, put it in front of the content.
