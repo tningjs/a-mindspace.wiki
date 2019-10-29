@@ -8,7 +8,7 @@ The goal of this task is research the current available softwares and define a s
 
 ## Current Standards To Follow
 
-### 1. Leverage Github Project as the core of the process.
+### Leverage Github Project as the core of the process.
 
 * Create a todo for each actionable item. All the completed tasks should be moved to "Done" first, then archive, in this way, they are [searchable from the filter](https://github.blog/2018-06-28-archive-project-board-cards/).
 * When task is done, at the end of the card, append proper result link, start with the keyword: `Fix: `
@@ -17,8 +17,8 @@ The goal of this task is research the current available softwares and define a s
 * For code changes, include the todo link at the end of the commit message, start with the keyword: `Refer: `
 * Avoid duplicate information, store everything on Github under the repository. E.g. Currently the todos and this article are in both Github and Evernote, they should be moved to Github Project and Github Wiki separately.
 
-### 2. Clear Commit
+### Clear Commit
 
 Each of the commit needs to have a clear commit message, and each commit should accomplish just ONE task instead of MANY. There are more details on [how to write a better commit message](https://github.com/tningjs/a-mindspace/blob/master/CONTRIBUTING.md#git-commit-messages).
 
-### 3. Use bitly.com to shorten the URLs whenever necessary, if an article is has a short Url, put it in from of the content.
+### Use bitly.com to shorten the URLs whenever necessary, if an article is has a short Url, put it in from of the content.
