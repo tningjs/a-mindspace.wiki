@@ -11,7 +11,9 @@ The goal of this task is research the current available softwares and define a s
 ### 1. Leverage Github Project as the core of the process
 
 * Create a todo for each actionable item
-* Associate a commit hash of the action item is addressed by making code changes
+* Append proper result link when the task is one, start with the keyword: `Fix: `
+    * Code changes, associate a commit hash or pull request link
+    * Documents, associate with a link
 * For external docs, add a link
 * Avoid duplicate information, store everything on Github under the repository. E.g. Currently the todos and this article are in both Github and Evernote, they should be moved to Github Project and Github Wiki separately.
 
